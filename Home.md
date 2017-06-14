@@ -1,1 +1,1 @@
-Move to [docs/Preference](https://github.com/muzuiget/user_agent_overrider/blob/master/docs/en-US/Preference.md)
+Move to [docs](https://github.com/muzuiget/user_agent_overrider/blob/master/docs/)
